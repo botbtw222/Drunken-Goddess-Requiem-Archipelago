@@ -1,23 +1,19 @@
 # Drunken Goddess Reflux for Archipelago
 
-An [Archipelago](https://archipelago.gg) multiworld randomizer for *Drunken Goddess Reflux* (Steam).
+An [Archipelago](https://archipelago.gg) multiworld randomizer for [Drunken Goddess Reflux](https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/) (Windows only :C).
 Your trick cards, demon drinks and key items are shuffled into the shared item pool with everyone
 else's games. Unlocking drinks, using tricks, finding souls and keys, winning battles and reaching
 endings send checks to the other players, and their finds come back to you as unlocks in the game.
 
-The Archipelago connection lives inside the game. When the game starts, a window opens with
-**Server / Slot name / Password / Connect / No Archipelago**. There is no separate client program
-to run, and players do not need Archipelago installed (only the host does).
+When the game starts, a window opens with the Server (archipelago.gg:123456) / Slot name / Password / Connect / No Archipelago**. There is no separate client program to run, and players do not need Archipelago installed (only the host does).
 
-**Status: early (0.2.0).** Connecting, receiving items and sending checks have been verified in
-the game against a local server. Nobody has finished a full randomized playthrough yet, so expect
-rough edges and back up your save first (see [Your save](#your-save)).
+The mod is in early testing (Version 0.2.0). Connecting, receiving items and sending checks have been verified in the game against a local server. However, nobody has finished a full randomized playthrough yet, so expect a few rough edges and glitches. Please back up your save first just in case (see [Your save](#your-save)).
 
 Download: [`dist/DrunkenGoddessReflux-Archipelago-0.2.0.zip`](dist/DrunkenGoddessReflux-Archipelago-0.2.0.zip)
 
 ---
 
-## 1. Installing the mod (every player)
+## 1. Installing the mod
 
 You need the game on Steam and Windows 10 or 11.
 
@@ -28,72 +24,60 @@ You need the game on Steam and Windows 10 or 11.
 3. Copy everything inside the zip's `Game` folder (`dwmapi.dll` and the `ue4ss` folder) into that
    `Win64` folder, next to the exe.
 
-That is the whole install. The `ue4ss` folder is [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS),
-the Unreal Engine mod loader, with this mod already inside it
-(`ue4ss\Mods\DrunkenGoddessRefluxAP\`). Use the UE4SS that comes in the zip: the mod is built
-against that exact build and another one may refuse to load it.
+The `ue4ss` folder is [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (the UE mod loader) with this mod already inside it
+(`ue4ss\Mods\DrunkenGoddessRefluxAP\`). Use the UE4SS that comes in the zip file; the mod is built
+on that exact build and another one may refuse to load it.
 
 If the game complains about a missing `MSVCP140.dll`, install the
 [Visual C++ 2022 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 To uninstall, delete `dwmapi.dll` and the `ue4ss` folder again.
 
-## 2. Setting up the multiworld (the host)
+## 2. Setting up the multiworld (for the host)
 
-Archipelago needs two things from this project: the **apworld** (so the generator knows the
-game's items, locations and logic) and one **YAML** per player (their options).
+Archipelago needs two things from this project: the .apworld file and one YAML/options file for each player.
 
 1. Install [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.8 or newer.
 2. Double-click `drunken_goddess_reflux.apworld` from the zip (or copy it into
    `C:\ProgramData\Archipelago\custom_worlds\`). Restart the Archipelago Launcher if it was open.
-3. Have each player open `Drunken Goddess Reflux.yaml` in a text editor, change `name:` to the
+3. Have each player open their .YAML file in a text editor, change `name:` to the
    name they want to play as (at most 16 characters) and send it to you. The other options are
-   explained inside the file; the defaults are fine for a first run.
+   explained inside the file.
 4. Put every YAML in `C:\ProgramData\Archipelago\Players\` and run **Generate** from the Launcher.
 5. Upload the zip from `C:\ProgramData\Archipelago\output\` at
-   https://archipelago.gg/uploads and create a room, or host it yourself with **Host** in the
+   [https://archipelago.gg/uploads](https://archipelago.gg/uploads) and create a room, or host it yourself with **Host** in the
    Launcher. Either way you get an address like `archipelago.gg:38281`.
 
-Players who have Archipelago installed can also use the optional text client, **Drunken Goddess
-Reflux Client** in the Launcher, instead of the in-game window. Most people will not need it.
-
-## 3. Playing
+## 3. Joining a multiworld
 
 1. Start the game through Steam. A second window titled **UE4SS Debugging Tools** opens next to
-   it, on its **Archipelago** tab.
-2. Type the room address, your slot name (the `name` from your YAML) and the password if the room
-   has one. Press **Connect**. The status line turns green once you are in.
-3. Press **Hide this window** to get it out of the way; it stays in the taskbar. Tick
-   **Connect automatically when the game starts** and next time it connects and hides itself.
-4. Play. Items you receive are applied straight away, even on the title screen. Cards and drinks you
-   have not received yet show as locked. Items that arrive during a run are held until the run ends.
+   it, on its Archipelago tab.
+2. Type the room address, your slot name (the name from your YAML) and the password if the room
+   has one. Press **Connect**. The status line will turn green when you are in.
+3. You can now hide the window (do not close it). You can tick **Connect automatically when the game starts** and next time it connects and hides itself.
 
-**No Archipelago (play normally)** turns the mod off for that session so the game behaves as
-usual.
+Pressing **No Archipelago** turns the mod off for that session so the game behaves as usual.
 
-The window also has a log of what happened and a chat box: anything typed there goes to the server,
-so `!hint Golden Key` or `!release` work like in any Archipelago client.
+The window also has a log of what happened and a chat box: anything typed there goes to the server, so commands like `!hint Golden Key` work like in any Archipelago client.
 
-The key `O` toggles the window if you close it by accident (UE4SS's default; change `ToggleGuiKey`
-in `ue4ss\UE4SS-settings.ini` if it clashes with anything). The window's other tabs (Console, Live
-View and so on) are UE4SS's own debugging tools and can be ignored.
+The key `O` toggles the window if you close it by accident (O is UE4SS's default. You can change it at `ToggleGuiKey` in `ue4ss\UE4SS-settings.ini` if it clashes with anything). The window's other tabs (Console, Live View and so on) are UE4SS's own debugging tools and can be ignored.
 
 ### What is randomized
 
-| In the pool (items)                    | Sends a check (locations)                                   |
-| -------------------------------------- | ----------------------------------------------------------- |
-| 10 trick cards                         | First use of each trick card                                |
-| 11 demon drinks                        | Each moment the vanilla game would have unlocked a drink    |
-| Silver Key, Golden Key, Goddess Fragment | Finding each key item                                     |
-| Coin bundles, alcohol tolerance, trick slots | First win on each of the five levels, plus win milestones |
-| Traps (optional)                       | Each ending, souls (how many is an option), secrets         |
+| Items                                           | Locations                                                   |
+| ----------------------------------------------- | ----------------------------------------------------------- |
+| All 10 trick cards                              | First use of each trick card                                |
+| All 11 demon drinks                             | Each moment the vanilla game would have unlocked a drink    |
+| The Silver Key, Golden Key and Goddess Fragment | Finding each key item                                       |
+| Coin bundles, alcohol tolerance and trick slots | First win on each of the five levels, plus win milestones   |
+| Traps (optional)                                | Each ending, souls and secrets                              |
 
 The goal is reaching a number of endings set in the YAML (`required_endings`, default 1).
 Death link is supported: a death in your game sends one out, and one coming in ends your run.
 
 ## 4. How it connects (for the curious)
 
-The mod has two halves that live in the same `ue4ss\Mods\DrunkenGoddessRefluxAP` folder:
+The mod has two halves that live in the same folder:
 
 - **`dlls\main.dll`** (C++) is the Archipelago client. It opens a WebSocket to the room using
   Windows' own networking (WinHTTP, so TLS works without extra libraries), speaks the Archipelago
@@ -123,8 +107,7 @@ them in-game and may still contain mistakes; `F7` in-game writes `discovery.txt`
 game actually has.
 
 Received items are never applied while a battle is running, and a drink or card stays readable for
-45 seconds after the game itself unlocks it. This works around a freeze one tester hit in a battle
-animation when an unlock changed under the game's feet.
+45 seconds after the game itself unlocks it. This is just to avoid changing battles as they are happening as an anti game-freeze
 
 ## 5. Something is wrong
 
