@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# C++ build output
+cppmod/build/
+*.pdb
+*.obj
+*.exp
+*.ilk
+
+# Large local-only things: the UE4SS source checkout, portable build tools, unpacked UE4SS release
+cppmod/RE-UE4SS/
+cppmod/tools/
+dist/ue4ss_release/
+dist/release_stage/

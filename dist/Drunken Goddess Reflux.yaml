@@ -1,0 +1,51 @@
+# Archipelago settings for Drunken Goddess Reflux.
+# Change "name" to your player name, adjust options if you like, then give this file to the host.
+# Every option below is set to its default; delete a line to keep the default.
+
+name: YourName
+game: Drunken Goddess Reflux
+description: Drunken Goddess Reflux
+
+Drunken Goddess Reflux:
+  # How many different endings you must reach to finish (1-10). 1 = any ending wins.
+  required_endings: 1
+
+  # Trick cards you start with, picked at random (1-10). Fewer than 2 makes early battles very hard.
+  starting_tricks: 2
+
+  # Drinks unlocked from the start, picked at random (1-11). Water is always available.
+  starting_drinks: 3
+
+  # Cumulative battle-win milestones that send checks: Battle Wins 1, 2, ... N (0-30).
+  # The first win on each of the five levels is always a check.
+  battle_win_checks: 10
+
+  # Reaching each ending sends a check.
+  ending_checks: true
+
+  # Using each trick card for the first time sends a check.
+  trick_use_checks: true
+
+  # The moments the vanilla game would unlock a drink become checks; the drink comes from the multiworld.
+  drink_unlock_checks: true
+
+  # Silver Key, Golden Key and Goddess Fragment are shuffled and finding them sends a check.
+  shuffle_key_items: true
+
+  # Which souls send checks: none, common (11), common_and_special (+Gold and Silver), all (+41 unique).
+  soul_checks: common
+
+  # Rabbit memo and holding 50 / 99 coins send checks.
+  secret_checks: true
+
+  # Also shuffle the eight ranked trick cards (Demon's Liver / Bad Buzz). Effect unverified; off by default.
+  trick_rank_up_items: false
+
+  # Replace some filler with traps (Chaser, Hangover, Trick Tax) and how much of the filler.
+  traps: false
+  trap_percentage: 20
+
+  # Standard Archipelago options.
+  death_link: false
+  progression_balancing: 50
+  accessibility: full

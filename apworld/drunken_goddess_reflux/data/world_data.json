@@ -1,0 +1,1854 @@
+{
+ "game": "Drunken Goddess Reflux",
+ "version": "0.1.0",
+ "base_id": 4150720000,
+ "max_game_level": 5,
+ "ending_count": 10,
+ "max_battle_win_checks": 30,
+ "regions": [
+  "Menu",
+  "Bar",
+  "Level 1",
+  "Level 2",
+  "Level 3",
+  "Level 4",
+  "Level 5",
+  "Endings"
+ ],
+ "exits": [
+  {
+   "from": "Menu",
+   "to": "Bar",
+   "rule": null
+  },
+  {
+   "from": "Bar",
+   "to": "Level 1",
+   "rule": null
+  },
+  {
+   "from": "Level 1",
+   "to": "Level 2",
+   "rule": {
+    "tricks": 1
+   }
+  },
+  {
+   "from": "Level 2",
+   "to": "Level 3",
+   "rule": {
+    "tricks": 2,
+    "drinks": 1
+   }
+  },
+  {
+   "from": "Level 3",
+   "to": "Level 4",
+   "rule": {
+    "tricks": 3,
+    "drinks": 2
+   }
+  },
+  {
+   "from": "Level 4",
+   "to": "Level 5",
+   "rule": {
+    "tricks": 4,
+    "drinks": 3
+   }
+  },
+  {
+   "from": "Bar",
+   "to": "Endings",
+   "rule": null
+  }
+ ],
+ "items": [
+  {
+   "name": "Trick: Check",
+   "key": "trick:1",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720000
+  },
+  {
+   "name": "Trick: Double-Fist",
+   "key": "trick:2",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720001
+  },
+  {
+   "name": "Trick: Cool Off",
+   "key": "trick:3",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720002
+  },
+  {
+   "name": "Trick: Demon's Blessing",
+   "key": "trick:4",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720003
+  },
+  {
+   "name": "Trick: Bell of Confusion",
+   "key": "trick:5",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720004
+  },
+  {
+   "name": "Trick: Breakthrough",
+   "key": "trick:6",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720005
+  },
+  {
+   "name": "Trick: Doping",
+   "key": "trick:7",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720006
+  },
+  {
+   "name": "Trick: Heaven or Hell",
+   "key": "trick:8",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720007
+  },
+  {
+   "name": "Trick: Pukey Kiss",
+   "key": "trick:9",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720008
+  },
+  {
+   "name": "Trick: Resetting Shot",
+   "key": "trick:10",
+   "kind": "trick",
+   "classification": "progression",
+   "count": 1,
+   "group": "Tricks",
+   "id": 4150720009
+  },
+  {
+   "name": "Trick: Demon's Liver Lv. 1",
+   "key": "trick:101",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720010
+  },
+  {
+   "name": "Trick: Demon's Liver Lv. 2",
+   "key": "trick:102",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720011
+  },
+  {
+   "name": "Trick: Demon's Liver Lv. 3",
+   "key": "trick:103",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720012
+  },
+  {
+   "name": "Trick: Demon's Liver Lv. MAX",
+   "key": "trick:104",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720013
+  },
+  {
+   "name": "Trick: Bad Buzz Lv. 1",
+   "key": "trick:201",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720014
+  },
+  {
+   "name": "Trick: Bad Buzz Lv. 2",
+   "key": "trick:202",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720015
+  },
+  {
+   "name": "Trick: Bad Buzz Lv. 3",
+   "key": "trick:203",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720016
+  },
+  {
+   "name": "Trick: Bad Buzz Lv. MAX",
+   "key": "trick:204",
+   "kind": "trick_rankup",
+   "classification": "useful",
+   "count": 1,
+   "group": "Trick Rank-Ups",
+   "id": 4150720017
+  },
+  {
+   "name": "Drink: Hellmouth",
+   "key": "drink:10",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720018
+  },
+  {
+   "name": "Drink: Hellquila",
+   "key": "drink:20",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720019
+  },
+  {
+   "name": "Drink: Hellspirytus",
+   "key": "drink:40",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720020
+  },
+  {
+   "name": "Drink: Lucifabsinthe",
+   "key": "drink:50",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720021
+  },
+  {
+   "name": "Drink: Belphemead",
+   "key": "drink:60",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720022
+  },
+  {
+   "name": "Drink: Asmoretto",
+   "key": "drink:70",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720023
+  },
+  {
+   "name": "Drink: Satavodka",
+   "key": "drink:80",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720024
+  },
+  {
+   "name": "Drink: Mammotreau",
+   "key": "drink:90",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720025
+  },
+  {
+   "name": "Drink: Leviavit",
+   "key": "drink:100",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720026
+  },
+  {
+   "name": "Drink: Beelzebourbon",
+   "key": "drink:110",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720027
+  },
+  {
+   "name": "Drink: Astaquila",
+   "key": "drink:120",
+   "kind": "drink",
+   "classification": "progression",
+   "count": 1,
+   "group": "Drinks",
+   "id": 4150720028
+  },
+  {
+   "name": "Silver Key",
+   "key": "key_item:KEY_SILVER",
+   "kind": "key_item",
+   "classification": "progression",
+   "count": 1,
+   "group": "Key Items",
+   "id": 4150720029
+  },
+  {
+   "name": "Golden Key",
+   "key": "key_item:KEY_GOLD",
+   "kind": "key_item",
+   "classification": "progression",
+   "count": 1,
+   "group": "Key Items",
+   "id": 4150720030
+  },
+  {
+   "name": "Goddess Fragment",
+   "key": "key_item:KEY_GODDESS_FRAGMENT",
+   "kind": "key_item",
+   "classification": "progression",
+   "count": 1,
+   "group": "Key Items",
+   "id": 4150720031
+  },
+  {
+   "name": "Tolerance Up",
+   "key": "alcohol_max:1",
+   "kind": "stat",
+   "classification": "useful",
+   "count": 8,
+   "group": "Stats",
+   "id": 4150720032
+  },
+  {
+   "name": "Extra Trick Slot",
+   "key": "trick_slot:1",
+   "kind": "stat",
+   "classification": "useful",
+   "count": 2,
+   "group": "Stats",
+   "id": 4150720033
+  },
+  {
+   "name": "Coins (10)",
+   "key": "coins:10",
+   "kind": "filler",
+   "classification": "filler",
+   "count": 0,
+   "group": "Coins",
+   "id": 4150720034
+  },
+  {
+   "name": "Coins (30)",
+   "key": "coins:30",
+   "kind": "filler",
+   "classification": "filler",
+   "count": 0,
+   "group": "Coins",
+   "id": 4150720035
+  },
+  {
+   "name": "Chaser Trap",
+   "key": "trap:chaser",
+   "kind": "trap",
+   "classification": "trap",
+   "count": 0,
+   "group": "Traps",
+   "id": 4150720036
+  },
+  {
+   "name": "Hangover Trap",
+   "key": "trap:hangover",
+   "kind": "trap",
+   "classification": "trap",
+   "count": 0,
+   "group": "Traps",
+   "id": 4150720037
+  },
+  {
+   "name": "Trick Tax Trap",
+   "key": "trap:tax",
+   "kind": "trap",
+   "classification": "trap",
+   "count": 0,
+   "group": "Traps",
+   "id": 4150720038
+  },
+  {
+   "name": "Victory",
+   "key": "event:victory",
+   "kind": "event",
+   "classification": "progression",
+   "count": 0,
+   "group": "",
+   "id": null
+  }
+ ],
+ "locations": [
+  {
+   "name": "Battle Win: Level 1",
+   "key": "battle_win_level:1",
+   "group": "Battles",
+   "region": "Level 1",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720000
+  },
+  {
+   "name": "Battle Win: Level 2",
+   "key": "battle_win_level:2",
+   "group": "Battles",
+   "region": "Level 2",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720001
+  },
+  {
+   "name": "Battle Win: Level 3",
+   "key": "battle_win_level:3",
+   "group": "Battles",
+   "region": "Level 3",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720002
+  },
+  {
+   "name": "Battle Win: Level 4",
+   "key": "battle_win_level:4",
+   "group": "Battles",
+   "region": "Level 4",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720003
+  },
+  {
+   "name": "Battle Win: Level 5",
+   "key": "battle_win_level:5",
+   "group": "Battles",
+   "region": "Level 5",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720004
+  },
+  {
+   "name": "Battle Wins: 1",
+   "key": "battle_wins:1",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 1
+   },
+   "kind": "check",
+   "id": 4150720005
+  },
+  {
+   "name": "Battle Wins: 2",
+   "key": "battle_wins:2",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 1
+   },
+   "kind": "check",
+   "id": 4150720006
+  },
+  {
+   "name": "Battle Wins: 3",
+   "key": "battle_wins:3",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 1
+   },
+   "kind": "check",
+   "id": 4150720007
+  },
+  {
+   "name": "Battle Wins: 4",
+   "key": "battle_wins:4",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2,
+    "drinks": 1
+   },
+   "kind": "check",
+   "id": 4150720008
+  },
+  {
+   "name": "Battle Wins: 5",
+   "key": "battle_wins:5",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2,
+    "drinks": 1
+   },
+   "kind": "check",
+   "id": 4150720009
+  },
+  {
+   "name": "Battle Wins: 6",
+   "key": "battle_wins:6",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2,
+    "drinks": 1
+   },
+   "kind": "check",
+   "id": 4150720010
+  },
+  {
+   "name": "Battle Wins: 7",
+   "key": "battle_wins:7",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3,
+    "drinks": 1
+   },
+   "kind": "check",
+   "id": 4150720011
+  },
+  {
+   "name": "Battle Wins: 8",
+   "key": "battle_wins:8",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3,
+    "drinks": 2
+   },
+   "kind": "check",
+   "id": 4150720012
+  },
+  {
+   "name": "Battle Wins: 9",
+   "key": "battle_wins:9",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3,
+    "drinks": 2
+   },
+   "kind": "check",
+   "id": 4150720013
+  },
+  {
+   "name": "Battle Wins: 10",
+   "key": "battle_wins:10",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4,
+    "drinks": 2
+   },
+   "kind": "check",
+   "id": 4150720014
+  },
+  {
+   "name": "Battle Wins: 11",
+   "key": "battle_wins:11",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4,
+    "drinks": 2
+   },
+   "kind": "check",
+   "id": 4150720015
+  },
+  {
+   "name": "Battle Wins: 12",
+   "key": "battle_wins:12",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4,
+    "drinks": 3
+   },
+   "kind": "check",
+   "id": 4150720016
+  },
+  {
+   "name": "Battle Wins: 13",
+   "key": "battle_wins:13",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 5,
+    "drinks": 3
+   },
+   "kind": "check",
+   "id": 4150720017
+  },
+  {
+   "name": "Battle Wins: 14",
+   "key": "battle_wins:14",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 5,
+    "drinks": 3
+   },
+   "kind": "check",
+   "id": 4150720018
+  },
+  {
+   "name": "Battle Wins: 15",
+   "key": "battle_wins:15",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 5,
+    "drinks": 3
+   },
+   "kind": "check",
+   "id": 4150720019
+  },
+  {
+   "name": "Battle Wins: 16",
+   "key": "battle_wins:16",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 6,
+    "drinks": 4
+   },
+   "kind": "check",
+   "id": 4150720020
+  },
+  {
+   "name": "Battle Wins: 17",
+   "key": "battle_wins:17",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 6,
+    "drinks": 4
+   },
+   "kind": "check",
+   "id": 4150720021
+  },
+  {
+   "name": "Battle Wins: 18",
+   "key": "battle_wins:18",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 6,
+    "drinks": 4
+   },
+   "kind": "check",
+   "id": 4150720022
+  },
+  {
+   "name": "Battle Wins: 19",
+   "key": "battle_wins:19",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 7,
+    "drinks": 4
+   },
+   "kind": "check",
+   "id": 4150720023
+  },
+  {
+   "name": "Battle Wins: 20",
+   "key": "battle_wins:20",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 7,
+    "drinks": 5
+   },
+   "kind": "check",
+   "id": 4150720024
+  },
+  {
+   "name": "Battle Wins: 21",
+   "key": "battle_wins:21",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 7,
+    "drinks": 5
+   },
+   "kind": "check",
+   "id": 4150720025
+  },
+  {
+   "name": "Battle Wins: 22",
+   "key": "battle_wins:22",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 5
+   },
+   "kind": "check",
+   "id": 4150720026
+  },
+  {
+   "name": "Battle Wins: 23",
+   "key": "battle_wins:23",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 5
+   },
+   "kind": "check",
+   "id": 4150720027
+  },
+  {
+   "name": "Battle Wins: 24",
+   "key": "battle_wins:24",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720028
+  },
+  {
+   "name": "Battle Wins: 25",
+   "key": "battle_wins:25",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720029
+  },
+  {
+   "name": "Battle Wins: 26",
+   "key": "battle_wins:26",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720030
+  },
+  {
+   "name": "Battle Wins: 27",
+   "key": "battle_wins:27",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720031
+  },
+  {
+   "name": "Battle Wins: 28",
+   "key": "battle_wins:28",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720032
+  },
+  {
+   "name": "Battle Wins: 29",
+   "key": "battle_wins:29",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720033
+  },
+  {
+   "name": "Battle Wins: 30",
+   "key": "battle_wins:30",
+   "group": "Battle Count",
+   "region": "Bar",
+   "rule": {
+    "tricks": 8,
+    "drinks": 6
+   },
+   "kind": "check",
+   "id": 4150720034
+  },
+  {
+   "name": "Ending #1",
+   "key": "ending:1",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720035
+  },
+  {
+   "name": "Ending #2",
+   "key": "ending:2",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720036
+  },
+  {
+   "name": "Ending #3",
+   "key": "ending:3",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720037
+  },
+  {
+   "name": "Ending #4",
+   "key": "ending:4",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720038
+  },
+  {
+   "name": "Ending #5",
+   "key": "ending:5",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720039
+  },
+  {
+   "name": "Ending #6",
+   "key": "ending:6",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 4
+   },
+   "kind": "check",
+   "id": 4150720040
+  },
+  {
+   "name": "Ending #7",
+   "key": "ending:7",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 4,
+    "items": [
+     "Silver Key"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720041
+  },
+  {
+   "name": "Ending #8",
+   "key": "ending:8",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 4,
+    "items": [
+     "Golden Key"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720042
+  },
+  {
+   "name": "Ending #9",
+   "key": "ending:9",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 5,
+    "drinks": 4,
+    "items": [
+     "Silver Key",
+     "Golden Key",
+     "Goddess Fragment"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720043
+  },
+  {
+   "name": "Ending #10",
+   "key": "ending:10",
+   "group": "Endings",
+   "region": "Endings",
+   "rule": {
+    "tricks": 6,
+    "drinks": 6,
+    "items": [
+     "Silver Key",
+     "Golden Key",
+     "Goddess Fragment"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720044
+  },
+  {
+   "name": "Find Silver Key",
+   "key": "key_item:KEY_SILVER",
+   "group": "Key Items",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720045
+  },
+  {
+   "name": "Find Golden Key",
+   "key": "key_item:KEY_GOLD",
+   "group": "Key Items",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720046
+  },
+  {
+   "name": "Find Goddess Fragment",
+   "key": "key_item:KEY_GODDESS_FRAGMENT",
+   "group": "Key Items",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4,
+    "items": [
+     "Silver Key",
+     "Golden Key"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720047
+  },
+  {
+   "name": "First Use: Check",
+   "key": "trick_used:1",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Check"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720048
+  },
+  {
+   "name": "First Use: Double-Fist",
+   "key": "trick_used:2",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Double-Fist"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720049
+  },
+  {
+   "name": "First Use: Cool Off",
+   "key": "trick_used:3",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Cool Off"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720050
+  },
+  {
+   "name": "First Use: Demon's Blessing",
+   "key": "trick_used:4",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Demon's Blessing"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720051
+  },
+  {
+   "name": "First Use: Bell of Confusion",
+   "key": "trick_used:5",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Bell of Confusion"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720052
+  },
+  {
+   "name": "First Use: Breakthrough",
+   "key": "trick_used:6",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Breakthrough"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720053
+  },
+  {
+   "name": "First Use: Doping",
+   "key": "trick_used:7",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Doping"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720054
+  },
+  {
+   "name": "First Use: Heaven or Hell",
+   "key": "trick_used:8",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Heaven or Hell"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720055
+  },
+  {
+   "name": "First Use: Pukey Kiss",
+   "key": "trick_used:9",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Pukey Kiss"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720056
+  },
+  {
+   "name": "First Use: Resetting Shot",
+   "key": "trick_used:10",
+   "group": "Trick Uses",
+   "region": "Level 1",
+   "rule": {
+    "items": [
+     "Trick: Resetting Shot"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720057
+  },
+  {
+   "name": "Unlock Drink: Hellmouth",
+   "key": "drink_unlocked:10",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720058
+  },
+  {
+   "name": "Unlock Drink: Hellquila",
+   "key": "drink_unlocked:20",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720059
+  },
+  {
+   "name": "Unlock Drink: Hellspirytus",
+   "key": "drink_unlocked:40",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720060
+  },
+  {
+   "name": "Unlock Drink: Lucifabsinthe",
+   "key": "drink_unlocked:50",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720061
+  },
+  {
+   "name": "Unlock Drink: Belphemead",
+   "key": "drink_unlocked:60",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720062
+  },
+  {
+   "name": "Unlock Drink: Asmoretto",
+   "key": "drink_unlocked:70",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720063
+  },
+  {
+   "name": "Unlock Drink: Satavodka",
+   "key": "drink_unlocked:80",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720064
+  },
+  {
+   "name": "Unlock Drink: Mammotreau",
+   "key": "drink_unlocked:90",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720065
+  },
+  {
+   "name": "Unlock Drink: Leviavit",
+   "key": "drink_unlocked:100",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720066
+  },
+  {
+   "name": "Unlock Drink: Beelzebourbon",
+   "key": "drink_unlocked:110",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4
+   },
+   "kind": "check",
+   "id": 4150720067
+  },
+  {
+   "name": "Unlock Drink: Astaquila",
+   "key": "drink_unlocked:120",
+   "group": "Drink Unlocks",
+   "region": "Bar",
+   "rule": {
+    "tricks": 4
+   },
+   "kind": "check",
+   "id": 4150720068
+  },
+  {
+   "name": "Soul: Blessed",
+   "key": "soul:SOULS_COMMON_BLESSED01",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720069
+  },
+  {
+   "name": "Soul: Drunkard's",
+   "key": "soul:SOULS_COMMON_DRUNKARD01",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720070
+  },
+  {
+   "name": "Soul: Envious V",
+   "key": "soul:SOULS_COMMON_ENVY05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720071
+  },
+  {
+   "name": "Soul: Gluttonous V",
+   "key": "soul:SOULS_COMMON_GLUTTONY05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720072
+  },
+  {
+   "name": "Soul: Greedy V",
+   "key": "soul:SOULS_COMMON_GREED05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720073
+  },
+  {
+   "name": "Soul: Lustful V",
+   "key": "soul:SOULS_COMMON_LUST05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720074
+  },
+  {
+   "name": "Soul: Miser's",
+   "key": "soul:SOULS_COMMON_MISER01",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720075
+  },
+  {
+   "name": "Soul: Prideful V",
+   "key": "soul:SOULS_COMMON_PRIDE05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720076
+  },
+  {
+   "name": "Soul: Intolerant",
+   "key": "soul:SOULS_COMMON_REJECTION01",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720077
+  },
+  {
+   "name": "Soul: Slothful V",
+   "key": "soul:SOULS_COMMON_SLOTH05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720078
+  },
+  {
+   "name": "Soul: Wrathful V",
+   "key": "soul:SOULS_COMMON_WRATH05",
+   "group": "Common Souls",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720079
+  },
+  {
+   "name": "Soul: Golden",
+   "key": "soul:SOULS_SPECIAL_GOLD01",
+   "group": "Special Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3,
+    "items": [
+     "Golden Key"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720080
+  },
+  {
+   "name": "Soul: Silver",
+   "key": "soul:SOULS_SPECIAL_SILVER01",
+   "group": "Special Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2,
+    "items": [
+     "Silver Key"
+    ]
+   },
+   "kind": "check",
+   "id": 4150720081
+  },
+  {
+   "name": "Soul: Envious I",
+   "key": "soul:SOULS_UNIQUE_ENVY01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720082
+  },
+  {
+   "name": "Soul: Envious II",
+   "key": "soul:SOULS_UNIQUE_ENVY02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720083
+  },
+  {
+   "name": "Soul: Envious III",
+   "key": "soul:SOULS_UNIQUE_ENVY03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720084
+  },
+  {
+   "name": "Soul: Envious IV",
+   "key": "soul:SOULS_UNIQUE_ENVY04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720085
+  },
+  {
+   "name": "Soul: Gluttonous I",
+   "key": "soul:SOULS_UNIQUE_GLUTTONY01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720086
+  },
+  {
+   "name": "Soul: Gluttonous II",
+   "key": "soul:SOULS_UNIQUE_GLUTTONY02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720087
+  },
+  {
+   "name": "Soul: Gluttonous III",
+   "key": "soul:SOULS_UNIQUE_GLUTTONY03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720088
+  },
+  {
+   "name": "Soul: Gluttonous IV",
+   "key": "soul:SOULS_UNIQUE_GLUTTONY04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720089
+  },
+  {
+   "name": "Soul: Greedy I",
+   "key": "soul:SOULS_UNIQUE_GREED01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720090
+  },
+  {
+   "name": "Soul: Greedy II",
+   "key": "soul:SOULS_UNIQUE_GREED02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720091
+  },
+  {
+   "name": "Soul: Greedy III",
+   "key": "soul:SOULS_UNIQUE_GREED03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720092
+  },
+  {
+   "name": "Soul: Greedy IV",
+   "key": "soul:SOULS_UNIQUE_GREED04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720093
+  },
+  {
+   "name": "Soul: Lustful I",
+   "key": "soul:SOULS_UNIQUE_LUST01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720094
+  },
+  {
+   "name": "Soul: Lustful II",
+   "key": "soul:SOULS_UNIQUE_LUST02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720095
+  },
+  {
+   "name": "Soul: Lustful III",
+   "key": "soul:SOULS_UNIQUE_LUST03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720096
+  },
+  {
+   "name": "Soul: Lustful IV",
+   "key": "soul:SOULS_UNIQUE_LUST04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720097
+  },
+  {
+   "name": "Soul: Prideful I",
+   "key": "soul:SOULS_UNIQUE_PRIDE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720098
+  },
+  {
+   "name": "Soul: Prideful II",
+   "key": "soul:SOULS_UNIQUE_PRIDE02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720099
+  },
+  {
+   "name": "Soul: Prideful III",
+   "key": "soul:SOULS_UNIQUE_PRIDE03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720100
+  },
+  {
+   "name": "Soul: Prideful IV",
+   "key": "soul:SOULS_UNIQUE_PRIDE04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720101
+  },
+  {
+   "name": "Soul: Slothful I",
+   "key": "soul:SOULS_UNIQUE_SLOTH01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720102
+  },
+  {
+   "name": "Soul: Slothful II",
+   "key": "soul:SOULS_UNIQUE_SLOTH02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720103
+  },
+  {
+   "name": "Soul: Slothful III",
+   "key": "soul:SOULS_UNIQUE_SLOTH03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720104
+  },
+  {
+   "name": "Soul: Slothful IV",
+   "key": "soul:SOULS_UNIQUE_SLOTH04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720105
+  },
+  {
+   "name": "Soul: Wrathful I",
+   "key": "soul:SOULS_UNIQUE_WRATH01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720106
+  },
+  {
+   "name": "Soul: Wrathful II",
+   "key": "soul:SOULS_UNIQUE_WRATH02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720107
+  },
+  {
+   "name": "Soul: Wrathful III",
+   "key": "soul:SOULS_UNIQUE_WRATH03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720108
+  },
+  {
+   "name": "Soul: Wrathful IV",
+   "key": "soul:SOULS_UNIQUE_WRATH04",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720109
+  },
+  {
+   "name": "Soul: Lost I",
+   "key": "soul:SOULS_UNIQUE_DAREKA01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720110
+  },
+  {
+   "name": "Soul: Lost II",
+   "key": "soul:SOULS_UNIQUE_DAREKA02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720111
+  },
+  {
+   "name": "Soul: Lost III",
+   "key": "soul:SOULS_UNIQUE_DAREKA03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720112
+  },
+  {
+   "name": "Soul: Cursed I",
+   "key": "soul:SOULS_UNIQUE_ICE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720113
+  },
+  {
+   "name": "Soul: Cursed II",
+   "key": "soul:SOULS_UNIQUE_ICE02",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720114
+  },
+  {
+   "name": "Soul: Cursed III",
+   "key": "soul:SOULS_UNIQUE_ICE03",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720115
+  },
+  {
+   "name": "Soul: Benevolent",
+   "key": "soul:SOULS_UNIQUE_CHARITY01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720116
+  },
+  {
+   "name": "Soul: Courageous",
+   "key": "soul:SOULS_UNIQUE_COURAGE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720117
+  },
+  {
+   "name": "Soul: Faithful",
+   "key": "soul:SOULS_UNIQUE_FAITH01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720118
+  },
+  {
+   "name": "Soul: Hopeful",
+   "key": "soul:SOULS_UNIQUE_HOPE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720119
+  },
+  {
+   "name": "Soul: Just",
+   "key": "soul:SOULS_UNIQUE_JUSTICE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720120
+  },
+  {
+   "name": "Soul: Disciplined",
+   "key": "soul:SOULS_UNIQUE_ORDER01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720121
+  },
+  {
+   "name": "Soul: Prudent",
+   "key": "soul:SOULS_UNIQUE_PRUDENCE01",
+   "group": "Unique Souls",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720122
+  },
+  {
+   "name": "Rabbit Memo",
+   "key": "rabbit:1",
+   "group": "Secrets",
+   "region": "Bar",
+   "rule": null,
+   "kind": "check",
+   "id": 4150720123
+  },
+  {
+   "name": "Hold 50 Coins",
+   "key": "coins:50",
+   "group": "Secrets",
+   "region": "Bar",
+   "rule": {
+    "tricks": 2
+   },
+   "kind": "check",
+   "id": 4150720124
+  },
+  {
+   "name": "Hold 99 Coins",
+   "key": "coins:99",
+   "group": "Secrets",
+   "region": "Bar",
+   "rule": {
+    "tricks": 3
+   },
+   "kind": "check",
+   "id": 4150720125
+  },
+  {
+   "name": "Goal",
+   "key": "event:goal",
+   "group": "",
+   "region": "Endings",
+   "rule": null,
+   "kind": "event",
+   "id": null
+  }
+ ]
+}
