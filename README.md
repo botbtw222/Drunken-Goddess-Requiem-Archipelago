@@ -5,7 +5,7 @@ Your trick cards, demon drinks and key items are shuffled into the shared item p
 else's games. Unlocking drinks, using tricks, finding souls and keys, winning battles and reaching
 endings send checks to the other players, and their finds come back to you as unlocks in the game.
 
-When the game starts, a window opens with the Server (archipelago.gg:123456) / Slot name / Password / Connect / No Archipelago**. There is no separate client program to run, and players do not need Archipelago installed (only the host does).
+When the game starts, a window opens with the Server (archipelago.gg:123456) / Slot name / Password / Connect / No Archipelago. There is no separate client program to run, and players do not need Archipelago installed (only the host does).
 
 The mod is in early testing (Version 0.2.0). Connecting, receiving items and sending checks have been verified in the game against a local server. However, nobody has finished a full randomized playthrough yet, so expect a few rough edges and glitches. Please back up your save first just in case (see [Your save](#your-save)).
 
